@@ -53,11 +53,10 @@ const game = document.querySelector('.container')
 const grid = document.querySelector('.grid')
 console.log(grid)
 
-// duplicate the cards array to create pairs
 const gameGrid = cardsArray.concat(cardsArray)
 
 gameGrid.sort(() => 0.5 - Math.random())
-// gameGrid.sort(() => 0.5 - Math.random()) works by tricking JavaScript's built-in sorting engine. As the algorithm goes through your array comparing pairs of cards, the formula randomly generates a positive or negative number for each comparison, acting like a coin flip. Based on this random result, the browser either swaps the two cards or leaves them in place, ultimately scattering the entire deck into unpredictable positions.
+
 
 gameGrid.forEach((item) => {
   const card = document.createElement('div')
